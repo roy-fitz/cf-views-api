@@ -9,7 +9,7 @@
   "cloudflare": {
     "bindings": {
       "CF_ACCOUNT_ID": {
-        "description": "Your Cloudflare account ID (dashboard \u2192 Workers & Pages \u2192 right sidebar)."
+        "description": "Your Cloudflare account ID (dashboard → Workers & Pages → right sidebar)."
       },
       "START_DATE": {
         "description": "Count views from this date, YYYY-MM-DD. Use your site's launch date."
@@ -18,5 +18,8 @@
         "description": "Cloudflare API token with Account Analytics Read permission."
       }
     }
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
   }
 }
