@@ -1,1 +1,3 @@
-CF_TOKEN= # API token with Account Analytics Read permission
+CF_ACCOUNT_ID=your-account-id
+START_DATE=2026-01-01
+CF_TOKEN=your-api-token
