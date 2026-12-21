@@ -30,7 +30,7 @@ API token with **Account Analytics Read** permission.
 ```bash
 git clone https://github.com/roy-fitz/cf-views-api.git
 cd cf-views-api
-# edit wrangler.toml: set CF_ACCOUNT_ID and START_DATE
+# edit wrangler.jsonc: set CF_ACCOUNT_ID and START_DATE
 npx wrangler secret put CF_TOKEN   # paste your API token
 npx wrangler deploy
 ```

@@ -1,7 +1,7 @@
 // cf-views-api — a live view counter for static sites, powered by
 // Cloudflare Web Analytics. No database, no third-party counter.
 //
-// Required bindings (see wrangler.toml):
+// Required bindings (see wrangler.jsonc):
 //   CF_ACCOUNT_ID  your Cloudflare account ID (variable)
 //   CF_TOKEN       API token with Account Analytics Read (secret)
 //   START_DATE     first day to count from, YYYY-MM-DD (variable)
