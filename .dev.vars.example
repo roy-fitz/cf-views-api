@@ -1,3 +1,4 @@
 CF_ACCOUNT_ID=your-account-id
+SITE_TAG=your-site-tag
 START_DATE=2026-01-01
 CF_TOKEN=your-api-token

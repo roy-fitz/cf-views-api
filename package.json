@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "deploy": "wrangler deploy --keep-vars",
-    "dev": "wrangler dev"
+    "dev": "wrangler dev",
+    "test": "node --test"
   },
   "cloudflare": {
     "bindings": {
@@ -16,6 +17,9 @@
       },
       "CF_TOKEN": {
         "description": "Cloudflare API token with Account Analytics Read permission."
+      },
+      "SITE_TAG": {
+        "description": "Web Analytics site tag for the one site to count (dashboard → Web Analytics → site → site tag)."
       }
     }
   },

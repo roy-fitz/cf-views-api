@@ -30,7 +30,9 @@ API token with **Account Analytics Read** permission.
 ```bash
 git clone https://github.com/roy-fitz/cf-views-api.git
 cd cf-views-api
-# edit wrangler.jsonc: set CF_ACCOUNT_ID and START_DATE
+npx wrangler secret put CF_ACCOUNT_ID
+npx wrangler secret put SITE_TAG       # Web Analytics site tag, one site only
+npx wrangler secret put START_DATE     # YYYY-MM-DD
 npx wrangler secret put CF_TOKEN   # paste your API token
 npx wrangler deploy
 ```
@@ -57,6 +59,7 @@ If the Worker is ever down, the placeholder simply stays — the page never brea
 | Binding | Type | Meaning |
 |---|---|---|
 | `CF_ACCOUNT_ID` | variable | Your Cloudflare account ID |
+| `SITE_TAG` | variable | Web Analytics site tag of the one site to count |
 | `START_DATE` | variable | First day to count from, `YYYY-MM-DD` |
 | `CF_TOKEN` | secret | API token with Account Analytics Read |
 
