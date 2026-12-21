@@ -5,18 +5,5 @@
   "scripts": {
     "deploy": "wrangler deploy",
     "dev": "wrangler dev"
-  },
-  "cloudflare": {
-    "bindings": {
-      "CF_ACCOUNT_ID": {
-        "description": "Your Cloudflare account ID (dashboard right sidebar, or Workers overview)"
-      },
-      "START_DATE": {
-        "description": "First day to count views from, YYYY-MM-DD"
-      },
-      "CF_TOKEN": {
-        "description": "API token with **Account Analytics Read** permission"
-      }
-    }
   }
 }
