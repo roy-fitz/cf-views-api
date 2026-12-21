@@ -9,6 +9,11 @@ reads one number back out and returns it as JSON:
 {"views": 2618}
 ```
 
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/roy-fitz/cf-views-api)
+
+One click: Cloudflare forks this repo to your account and prompts for the
+account ID, start date, and API token during setup.
+
 ## How it works
 
 1. Cloudflare Web Analytics counts pageviews on your site (free, privacy-friendly).
