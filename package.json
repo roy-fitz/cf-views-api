@@ -5,5 +5,18 @@
   "scripts": {
     "deploy": "wrangler deploy",
     "dev": "wrangler dev"
+  },
+  "cloudflare": {
+    "bindings": {
+      "CF_ACCOUNT_ID": {
+        "description": "Your Cloudflare account ID (dashboard \u2192 Workers & Pages \u2192 right sidebar)."
+      },
+      "START_DATE": {
+        "description": "Count views from this date, YYYY-MM-DD. Use your site's launch date."
+      },
+      "CF_TOKEN": {
+        "description": "Cloudflare API token with Account Analytics Read permission."
+      }
+    }
   }
 }
